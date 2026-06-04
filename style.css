@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+section {
+    padding: 50px;
+}
+
+.home {
+    background: #f4f4f4;
+}
+
+.about {
+    background: #e3f2fd;
+}
+
+.join {
+    background: #d1c4e9;
+}
+
+.btn, button {
+    padding: 10px 20px;
+    background: purple;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+footer {
+    background: black;
+    color: white;
+    padding: 10px;
+}
